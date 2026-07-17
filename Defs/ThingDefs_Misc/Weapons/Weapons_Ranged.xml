@@ -89,6 +89,7 @@
     <weaponTags>
       <li>ShortShots</li>
       <li>IndustrialGunAdvanced</li>
+      <li>GNF_POOL_SMG_Heavy</li>
     </weaponTags>
   </ThingDef>
 
@@ -175,6 +176,7 @@
     <weaponTags>
       <li>IndustrialGunAdvanced</li>
       <li>AssaultRifle</li>
+      <li>GNF_POOL_AssaultRifle_Intermediate</li>
     </weaponTags>
   </ThingDef>
 
@@ -246,6 +248,7 @@
     <weaponTags>
       <li>IndustrialGunAdvanced</li>
       <li>AssaultRifle</li>
+      <li>GNF_POOL_AssaultRifle_Intermediate</li>
     </weaponTags>
     <equippedStatOffsets>
       <HuntingStealth>0.15</HuntingStealth>
@@ -336,6 +339,7 @@
     <weaponTags>
       <li>IndustrialGunAdvanced</li>
       <li>AssaultRifle</li>
+      <li>GNF_POOL_BattleRifle</li>
     </weaponTags>
   </ThingDef>
 
@@ -407,6 +411,7 @@
     <weaponTags>
       <li>IndustrialGunAdvanced</li>
       <li>AssaultRifle</li>
+      <li>GNF_POOL_BattleRifle</li>
     </weaponTags>
     <equippedStatOffsets>
       <HuntingStealth>0.15</HuntingStealth>
@@ -498,6 +503,7 @@
     </weaponClasses>
     <weaponTags Inherit="False">      <!-- make sure no other raiders wield this monstrum -->
       <li>SniperRifle</li>
+      <li>GNF_POOL_Sniper_Standard</li>
     </weaponTags>
   </ThingDef>
 
@@ -587,6 +593,7 @@
     </weaponClasses>
     <weaponTags Inherit="False">      <!-- make sure no other raiders wield this monstrum -->
       <li>SniperRifle</li>
+      <li>GNF_POOL_AntiMaterial</li>
     </weaponTags>
     <equippedStatOffsets>
       <MoveSpeed>-0.25</MoveSpeed>      <!-- drawback -->
