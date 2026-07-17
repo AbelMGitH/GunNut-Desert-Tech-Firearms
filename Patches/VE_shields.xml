@@ -9,7 +9,7 @@
                 <li Class="PatchOperationAddModExtension">
                     <xpath>/Defs/ThingDef[defName="HRK_DTMicron"] </xpath>
                     <value>
-                        <li Class="VFECore.ThingDefExtension">
+                        <li Class="VEF.Things.ThingDefExtension">
                             <usableWithShields>true</usableWithShields>
                         </li>
                     </value>
